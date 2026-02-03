@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunrise Multiventures</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #f9fafb;
+      color: #111827;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #111827;
+    }
+    .cart {
+      font-size: 1rem;
+      color: #2563eb;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+    .hero button {
+      padding: 12px 24px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Product Panels */
+    .product-panels {
+      display: flex;
+      justify-content: center;
+      gap: 80px;
+      padding: 80px 40px;
+    }
+    .panel {
+      width: 300px;
+      height: 400px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 12px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .panel::after {
+       content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+    }
+    .panel-content {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+      z-index: 1;
+    }
+    .panel-content h2 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+    .panel-content a {
+      color: #facc15;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Categories */
+    .categories {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .categories h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .category {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      font-weight: 600;
+      transition: 0.5s all ease-in-out;
+    }
+
+    .category:hover {
+      cursor: pointer;
+      background-color: #6b6b6b;
+      color: #fff;
+      box-shadow: 0 0 5px 5px #d1d1d1;
+    }
+
+    /* Featured Products */
+    .products {
+      padding: 60px 20px;
+      background: #f3f4f6;
+      text-align: center;
+    }
+    .products h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .product {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+    .product-info {
+      padding: 15px;
+    }
+    .product-info h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+    .price {
+      color: #2563eb;
+      font-weight: bold;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: #6b7280;
+      margin-left: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">SUNRISE MULTIVENTURES</div>
+    <div class="cart">🛒 Cart (0)</div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>We sell all kind Qualty fooodstuffs.</h1>
+    <p>Shop our qualty foodstuffs, premium, and affordable.</p>
+    <button>Shop Now</button>
+  </section>
+
+  <!-- Product Panels -->
+  <section class="product-panels">
+    <div class="panel" style="background-image: url('https://tse3.mm.bing.net/th/id/OIP.3e9H93BEIQbEA-aKoCj2qwHaEA?rs=1&pid=ImgDetMain&o=7&rm=3');">
+      <div class="panel-content">
+        <h2>LOCAL FOODSTUFF</h2>
+        <a href="#">Shop All</a>
+      </div>
+    </div>
+    
+    <div class="panel" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.JDGJNrNGKJa-pT2H3yfGCAHaFy?rs=1&pid=ImgDetMain&o=7&rm=3');">
+      <div class="panel-content">
+        <h2>PACKAGED FOODSTUFF</h2>
+        <a href="#">Shop All</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <h2>Shop by Category</h2>
+    <div class="category-grid">
+      <div class="category">Garri</div>
+      <div class="category">Elubo</div>
+      <div class="category">Yam</div>
+      <div class="category">Indomie</div>
+      <div class="category">Spagetti</div>
+      <div class="category">maize</div>
+      <div class="category">Semo</div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products">
+    <h2>Best Sellers</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://laderafarmsng.com/wp-content/uploads/2024/12/elubo.jpg" alt="Elubo">
+        <div class="product-info">
+          <h3>ELUBO(YAM FLOUR)</h3>
+          <span class="price">8,000</span><span class="old-price">10,000</span>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.7r2K4XLT1LPFoz3FW4sSegHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Jeans">
+        <div class="product-info">
+          <h3>GARRI</h3>
+          <span class="price">5,000</span><span class="old-price">7,000</span>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://th.bing.com/th/id/R.88ff2f3a99d6ead6a8fb936eaf1dca42?rik=MRSHpch4nQjJ2Q&pid=ImgRaw&r=0" alt="tees">
+        <div class="product-info">
+          <h3>TEES</h3>
+          <span class="price">10,000</span><span class="old-price">12,000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
